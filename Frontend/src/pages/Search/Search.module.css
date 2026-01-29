@@ -1,0 +1,140 @@
+.shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+.main {
+  padding: 24px;
+}
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.searchBox {
+  position: relative;
+  margin-bottom: 18px;
+}
+.input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+.input:focus {
+  border-color: #bbb;
+}
+.clearBtn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #f2f2f2;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 8px 0 10px;
+}
+.muted {
+  color: #888;
+  font-size: 14px;
+}
+
+.usersList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.userRow {
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+.userLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.userLink:hover {
+  background: #fafafa;
+}
+.userAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #e6e6e6;
+}
+.userMeta {
+  display: grid;
+}
+.userName {
+  font-weight: 600;
+}
+.userFull {
+  font-size: 13px;
+  color: #777;
+}
+
+.exploreSection {
+  margin-top: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.tile {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  background: #000;
+}
+.tileImg {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.error {
+  background: #ffe9e9;
+  color: #a30000;
+  border: 1px solid #ffb4b4;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.menuBtn {
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.menuBtn:hover {
+  background: #f7f7f7;
+}

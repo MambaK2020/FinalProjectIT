@@ -1,0 +1,144 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.info {
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.name {
+  margin: 0;
+  font-size: 20px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sub {
+  color: #666;
+  margin-top: 8px;
+}
+
+.bio {
+  margin-top: 12px;
+  white-space: pre-wrap;
+}
+
+.center {
+  padding: 24px;
+  text-align: center;
+}
+
+/* двухколоночный каркас со сайдбаром слева */
+.shell {
+  display: grid;
+  grid-template-columns: 240px 1fr; /* ширина Sidebar */
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* правая часть (контент) */
+.main {
+  padding: 24px;
+}
+
+/* контейнер */
+.container {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* правая часть хедера */
+.headerRight {
+  flex: 1;
+}
+
+/* верхняя строка: имя + кнопка */
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.username {
+  margin: 0;
+  font-size: 22px;
+}
+
+.editBtn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+/* статистика */
+.stats {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+/* сетка превью */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+/* квадратная плитка с фоном */
+.tile {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  cursor: pointer;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #888;
+}

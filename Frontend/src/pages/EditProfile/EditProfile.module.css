@@ -1,0 +1,159 @@
+.page {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.aside {
+  border-right: 1px solid #eee;
+}
+
+.main {
+  padding: 32px 40px;
+  max-width: 980px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.form {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.avatarBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1px solid #eaeaea;
+  background: #fafafa;
+}
+
+.newPhotoBtn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+
+.fields {
+  display: grid;
+  gap: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: #666;
+}
+
+.input,
+.textarea {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+}
+.input:focus,
+.textarea:focus {
+  border-color: #bbb;
+}
+
+.textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.actions {
+  margin-top: 16px;
+}
+
+.saveBtn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #3897f0;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ok {
+  margin-top: 10px;
+  color: #2a7a2a;
+}
+.err {
+  margin-top: 10px;
+  color: #c0392b;
+}
+
+.footer {
+  margin-top: 24px;
+  padding: 20px 0 10px;
+  color: #999;
+  font-size: 12px;
+}
+.footerNav {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.footerNav a {
+  color: inherit;
+  text-decoration: none;
+}
+.copy {
+  color: #aaa;
+  text-transform: uppercase;
+}
+.center {
+  padding: 40px;
+  text-align: center;
+}
+
+/* счётчик символов рядом с лейблом About  */
+.counter {
+  float: right;
+  color: #aaa;
+  font-weight: 400;
+}
+
+/* выравниваем форму по центру контейнера как в макете  */
+.main {
+  padding: 32px 40px;
+  max-width: 980px;
+  margin: 0 auto; 
+}
+
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-start;
+}
+.saveBtn {
+  min-width: 140px;
+}

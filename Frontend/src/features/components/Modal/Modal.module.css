@@ -1,0 +1,36 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+    display: grid;
+    place-items: center;
+    z-index: 1000;
+  }
+  
+  .dialog {
+    position: relative;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 1000px;
+    width: 96vw;
+    max-height: 92vh;
+    display: grid;
+    grid-template-columns: 1fr 420px; /* слева фото, справа инфо */
+    outline: none;
+  }
+  
+  .close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: none;
+    background: rgba(0,0,0,.5);
+    color: #fff;
+    border-radius: 999px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    z-index: 2;
+  }
+  

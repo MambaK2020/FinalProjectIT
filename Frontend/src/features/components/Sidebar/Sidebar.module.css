@@ -1,0 +1,88 @@
+/* уже есть */
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 240px;
+  border-right: 1px solid #eaeaea;
+  background: #fff;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand {
+  font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #111;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.link:hover {
+  background: #f6f6f6;
+}
+
+.active {
+  background: #efefef;
+  font-weight: 600;
+}
+
+.icon {
+  width: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon svg {
+  display: block;
+  color: currentColor;
+}
+
+.text {
+  font-size: 15px;
+}
+
+/* НИЖЕ — новое */
+
+/* растяжка, чтобы logout был снизу */
+.spacer {
+  flex: 1;
+}
+
+/* кнопка-линк для logout */
+.linkButton {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #111;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s ease;
+}
+.linkButton:hover {
+  background: #f6f6f6;
+}

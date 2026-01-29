@@ -1,0 +1,52 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.5);
+  display: grid;
+  place-items: center;
+}
+.sheet {
+  width: min(92vw, 380px);
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.item + .item {
+  border-top: 1px solid #eee;
+}
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  background: #fff;
+  border: 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn:hover {
+  background: #f6f6f6;
+}
+.destructive {
+  color: #e53935;
+  font-weight: 600;
+}
+
+.cancel {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 0;
+  cursor: pointer;
+  border-top: 1px solid #eee;
+  border-radius: 0 0 14px 14px;
+  font-weight: 600;
+}

@@ -1,0 +1,161 @@
+.shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+  background: #fff;
+}
+.main {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chk {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #555;
+}
+
+.secondary {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+.secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+.unread {
+  background: #f3f7ff;
+}
+
+.link {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 10px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.body {
+  display: grid;
+  gap: 4px;
+}
+.text {
+  font-size: 14px;
+}
+.text strong {
+  font-weight: 700;
+}
+.meta {
+  font-size: 12px;
+  color: #777;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.type {
+  text-transform: capitalize;
+  color: #888;
+}
+.dot {
+  color: #bbb;
+}
+.time {
+  color: #888;
+}
+
+.actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+}
+.danger {
+  padding: 8px 12px;
+  border: 1px solid #ffd1d1;
+  border-radius: 10px;
+  background: #fff5f5;
+  color: #a40000;
+  cursor: pointer;
+}
+
+.moreBox {
+  display: grid;
+  place-items: center;
+  margin-top: 12px;
+}
+.moreBtn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #0a66ff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.center {
+  padding: 24px;
+  text-align: center;
+}
+.empty {
+  padding: 36px 12px;
+  text-align: center;
+  color: #777;
+}
+
+.menuBtn {
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.menuBtn:hover {
+  background: #f7f7f7;
+}

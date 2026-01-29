@@ -1,0 +1,33 @@
+{
+    "compilerOptions": {
+      /* БАЗА */
+      "target": "ES2022",
+      "module": "NodeNext",                 // важное изменение
+      "moduleResolution": "NodeNext",       // важное изменение
+  
+      /* ОКРУЖЕНИЕ/ТИПЫ */
+      "lib": ["ES2022"],                    // DOM убрали
+      "strict": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "resolveJsonModule": true,            // ок; если импортируешь JSON в ESM, TS добавит assert
+  
+      /* СТРУКТУРА */
+      "rootDir": "./src",
+      "outDir": "./dist",
+      "baseUrl": ".",
+      "paths": {
+        "@/*": ["src/*"]                    // безопасный алиас
+      },
+  
+      /* ПРОЧЕЕ */
+      "forceConsistentCasingInFileNames": true,
+      "skipLibCheck": true,
+      "sourceMap": true,
+      "inlineSources": true,
+      "noEmitOnError": true
+    },
+    "include": ["src/**/*.ts"],
+    "exclude": ["node_modules", "dist"]
+  }
+  
